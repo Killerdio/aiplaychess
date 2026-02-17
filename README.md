@@ -13,6 +13,11 @@ pip install pygame
 ```
 
 ## 运行
+单人对战ai（PVE）
 ```bash
 python main.py
+```
+双人对战（PVP）
+```bash
+python main.py --mode pvp
 ```
